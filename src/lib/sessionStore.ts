@@ -23,7 +23,7 @@ export interface ReplaySample {
   referenceSM: number | null;
   optimalSpeedMps: number | null;
   curvaturePerM: number | null;
-  // Present only on sources that report them (ACC). They are optional, not
+  // Present only on sources that report them (ACC and AC). They are optional, not
   // null-filled, so the canonical digest of F1TENTH and AutoDRIVE sessions
   // imported before these fields existed does not change.
   brake?: number | null;
@@ -46,8 +46,8 @@ export interface SessionCapabilities {
   collision: 'unavailable';
 }
 
-export type SessionSource = 'f1tenth' | 'autodrive' | 'acc';
-export type SessionSimulator = 'f1tenth_gym' | 'AutoDRIVE Simulator' | 'Assetto Corsa Competizione';
+export type SessionSource = 'f1tenth' | 'autodrive' | 'acc' | 'ac';
+export type SessionSimulator = 'f1tenth_gym' | 'AutoDRIVE Simulator' | 'Assetto Corsa Competizione' | 'Assetto Corsa';
 
 export interface StoredSession {
   schemaVersion: 'blurr.local-session.v1';
@@ -72,7 +72,7 @@ export interface StoredSession {
   droppedFrames: number;
   capabilities: SessionCapabilities;
   samples: ReplaySample[];
-  // ACC only: stretches where the game was paused. durationS includes them.
+  // ACC and AC only: stretches where the game was paused. durationS includes them.
   pauseGaps?: PauseGap[];
 }
 
@@ -158,7 +158,7 @@ interface NormalizedCore {
   droppedFrames: number;
   capabilities: SessionCapabilities;
   samples: ReplaySample[];
-  // ACC only: stretches where the game was paused. durationS includes them.
+  // ACC and AC only: stretches where the game was paused. durationS includes them.
   pauseGaps?: PauseGap[];
 }
 
@@ -347,16 +347,27 @@ const unitIntervalAt = (value: unknown, path: string): number => {
   return parsed;
 };
 
-const normalizeAccCapture = (input: unknown): NormalizedCore => {
+interface AssettoKind {
+  source: 'acc' | 'ac';
+  simulator: 'Assetto Corsa Competizione' | 'Assetto Corsa';
+  // Original AC resets its completed-lap counter to 0 when the driver restarts
+  // the session, and one recording can contain a restart. ACC does not.
+  lapMayResetToZero: boolean;
+}
+
+const ACC_KIND: AssettoKind = { source: 'acc', simulator: 'Assetto Corsa Competizione', lapMayResetToZero: false };
+const AC_KIND: AssettoKind = { source: 'ac', simulator: 'Assetto Corsa', lapMayResetToZero: true };
+
+const normalizeAssettoCapture = (input: unknown, kind: AssettoKind): NormalizedCore => {
   const root = recordAt(input, 'capture');
   const runtime = recordAt(root.runtime, 'runtime');
   const circuit = recordAt(root.circuit, 'circuit');
   const outcome = recordAt(root.outcome, 'outcome');
   const rawSamples = arrayAt(root.samples, 'samples');
   assertExact(root.schema_version, 'blurr.telemetry-session.v1', 'schema_version');
-  assertExact(root.source_kind, 'acc', 'source_kind');
+  assertExact(root.source_kind, kind.source, 'source_kind');
   assertExact(root.status, 'sealed', 'status');
-  assertExact(runtime.simulator, 'Assetto Corsa Competizione', 'runtime.simulator');
+  assertExact(runtime.simulator, kind.simulator, 'runtime.simulator');
   assertExact(runtime.receive_clock, 'python.time.perf_counter', 'runtime.receive_clock');
   assertExact(runtime.ingest, 'shared_memory', 'runtime.ingest');
 
@@ -378,7 +389,11 @@ const normalizeAccCapture = (input: unknown): NormalizedCore => {
     const speedMps = numberAt(telemetry.speed_mps, `${path}.speed_mps`);
     if (speedMps < 0) throw new Error(`${path}.speed_mps must be nonnegative`);
     const lap = integerAt(telemetry.lap, `${path}.lap`);
-    if (lap < previousLap) throw new Error(`${path}.lap must not decrease`);
+    if (lap < previousLap && !(kind.lapMayResetToZero && lap === 0)) {
+      throw new Error(kind.lapMayResetToZero
+        ? `${path}.lap must not decrease, except a reset to 0 on a session restart`
+        : `${path}.lap must not decrease`);
+    }
     previousLap = lap;
     // World position and heading are checked for shape only. Which axes are
     // horizontal has not been verified against a moving recording, so no pose
@@ -425,8 +440,8 @@ const normalizeAccCapture = (input: unknown): NormalizedCore => {
 
   return {
     schemaVersion: 'blurr.local-session.v1',
-    source: 'acc',
-    simulator: 'Assetto Corsa Competizione',
+    source: kind.source,
+    simulator: kind.simulator,
     circuitName: stringAt(circuit.name, 'circuit.name'),
     capturedAtUtc,
     analysisVersion: 'raw-v1',
@@ -473,8 +488,10 @@ export const importSealedSessionFile = async (
     : root.source_kind === 'autodrive'
       ? normalizeAutoDriveCapture(parsed)
       : root.source_kind === 'acc'
-        ? normalizeAccCapture(parsed)
-        : (() => { throw new Error('source_kind must be f1tenth, autodrive or acc'); })();
+        ? normalizeAssettoCapture(parsed, ACC_KIND)
+        : root.source_kind === 'ac'
+          ? normalizeAssettoCapture(parsed, AC_KIND)
+          : (() => { throw new Error('source_kind must be f1tenth, autodrive, acc or ac'); })();
   const canonicalBytes = new TextEncoder().encode(stableStringify(asJsonValue(core)));
   const [sourceFileSha256, canonicalSha256] = await Promise.all([sha256(bytes), sha256(canonicalBytes)]);
   return {
@@ -490,7 +507,7 @@ export const importSealedSessionFile = async (
 
 const isStoredSession = (value: unknown): value is StoredSession => {
   if (!isRecord(value) || value.schemaVersion !== 'blurr.local-session.v1'
-    || (value.source !== 'f1tenth' && value.source !== 'autodrive' && value.source !== 'acc')
+    || (value.source !== 'f1tenth' && value.source !== 'autodrive' && value.source !== 'acc' && value.source !== 'ac')
     || typeof value.canonicalSha256 !== 'string' || !/^[a-f0-9]{64}$/u.test(value.canonicalSha256)
     || value.id !== `${value.source}:${value.canonicalSha256.slice(0, 24)}`
     || !Array.isArray(value.samples) || value.samples.length < 1 || value.samples.length > MAX_SESSION_SAMPLES

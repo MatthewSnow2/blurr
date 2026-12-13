@@ -288,7 +288,7 @@ test('rejects malformed ACC captures', async () => {
     await assert.rejects(importSealedSessionFile(jsonFile(capture, 'acc.json')), message);
   }
   const unknown = { ...accFixture(), source_kind: 'iracing' };
-  await assert.rejects(importSealedSessionFile(jsonFile(unknown, 'x.json')), /source_kind must be f1tenth, autodrive or acc/);
+  await assert.rejects(importSealedSessionFile(jsonFile(unknown, 'x.json')), /source_kind must be f1tenth, autodrive, acc or ac$/);
 });
 
 test('adding the ACC source leaves existing F1TENTH and AutoDRIVE digests unchanged', async () => {
@@ -301,4 +301,158 @@ test('adding the ACC source leaves existing F1TENTH and AutoDRIVE digests unchan
   assert.equal('pauseGaps' in f1, false);
   assert.equal('brake' in f1.samples[0], false);
   assert.equal('brake' in autodrive.samples[0], false);
+});
+
+test('adding the original AC source leaves the ACC digest unchanged', async () => {
+  // Digest computed from main at dd3facf, before original AC support. The ACC
+  // and AC normalizers share code, so this pins that ACC output did not move.
+  const acc = await importSealedSessionFile(jsonFile(accFixture(), 'acc.json'));
+  assert.equal(acc.canonicalSha256, 'ac4897c6f2606aae22a1b482aa57c6b116b7a283b380af9986fe45da1344cb23');
+});
+
+// Original Assetto Corsa: same envelope as ACC, no lap-valid flag, and the lap
+// counter resets to 0 when the driver restarts the session.
+const acSample = (sequence: number, time: number, extra: Record<string, unknown> = {}) => ({
+  sequence,
+  received_monotonic_s: time,
+  telemetry: {
+    speed_mps: 40, throttle: 0.6, brake: 0, steering: -0.05, gear_raw: 4, rpm: 6500,
+    spline: 0.25 + sequence * 0.01, lap: 1, lap_time_ms: 1000 + sequence * 16, tyres_out: 0, ...extra,
+  },
+});
+
+const acFixture = () => ({
+  schema_version: 'blurr.telemetry-session.v1',
+  source_kind: 'ac',
+  status: 'sealed',
+  captured_at_utc: '2026-12-03T03:58:08.846342Z',
+  runtime: {
+    simulator: 'Assetto Corsa',
+    receive_clock: 'python.time.perf_counter',
+    ingest: 'shared_memory',
+    export_rate_hz: 60,
+  },
+  circuit: { name: 'ks_laguna_seca' },
+  vehicle: { model: 'ks_ferrari_488_gt3' },
+  outcome: {
+    sample_count: 3,
+    source_row_count: 1200,
+    dropped_frames: 0,
+    pause_gaps: [{ start_s: 0.01667, duration_s: 60 }],
+    laps: [{ segment: 0, lap_index: 1, start_s: 0, end_s: 60.01667, complete: false, valid: null }],
+  },
+  samples: [
+    acSample(0, 0),
+    acSample(1, 0.01667, { brake: 0.8, throttle: 0 }),
+    acSample(2, 60.01667, { position: [-253.01, -12.02, -298.12], heading_rad: 0.63 }),
+  ],
+});
+
+test('imports an original AC session like ACC, under its own source and simulator', async () => {
+  const first = await importSealedSessionFile(jsonFile(acFixture(), 'ac.json'), '2026-12-03T04:00:00.000Z');
+  const second = await importSealedSessionFile(jsonFile(acFixture(), 'ac.json'), '2026-12-03T05:00:00.000Z');
+  assert.equal(first.id, `ac:${first.canonicalSha256.slice(0, 24)}`);
+  assert.equal(first.id, second.id);
+  assert.equal(first.source, 'ac');
+  assert.equal(first.simulator, 'Assetto Corsa');
+  assert.equal(first.circuitName, 'ks_laguna_seca');
+  assert.equal(first.sampleCount, 3);
+  assert.equal(first.durationS, 60.01667);
+  assert.deepEqual(first.pauseGaps, [{ startS: 0.01667, durationS: 60 }]);
+  assert.equal(first.samples[0].speedMps, 40);
+  assert.equal(first.samples[0].steeringRad, -0.05);
+  assert.equal(first.samples[1].brake, 0.8);
+  assert.equal(first.samples[1].throttle, 0);
+  assert.equal(first.samples[0].trackPosition, 0.25);
+  assert.equal(first.samples[0].lap, 1);
+  assert.equal(first.capabilities.speed, 'measured_mps');
+  assert.equal(first.capabilities.braking, 'reported_source_unit');
+  assert.equal(first.capabilities.pose, 'unavailable');
+  assert.equal(first.capabilities.reference, 'unavailable');
+  assert.equal(first.referenceKind, 'unavailable');
+  assert.equal(first.samples[2].poseXM, null);
+  assert.equal(first.samples[2].headingRad, null);
+  assert.equal(first.meanAbsLateralDeviationM, null);
+
+  // The same samples under ACC identity hash differently, so the two sources never share an id.
+  const asAcc = { ...acFixture(), source_kind: 'acc', runtime: { ...acFixture().runtime, simulator: 'Assetto Corsa Competizione' } };
+  assert.notEqual((await importSealedSessionFile(jsonFile(asAcc, 'acc.json'))).canonicalSha256, first.canonicalSha256);
+
+  const storage = new MemoryStorage();
+  new LocalSessionStore(storage).save(first);
+  const reloaded = new LocalSessionStore(storage).load(first.id);
+  assert.equal(reloaded?.source, 'ac');
+  assert.deepEqual(reloaded?.pauseGaps, first.pauseGaps);
+  assert.equal(reloaded?.canonicalSha256, first.canonicalSha256);
+});
+
+test('an AC lap counter may reset to 0 on a session restart, but ACC may not', async () => {
+  const restarted = acFixture();
+  restarted.samples[0].telemetry.lap = 2;
+  restarted.samples[1].telemetry.lap = 0;
+  restarted.samples[2].telemetry.lap = 1;
+  const imported = await importSealedSessionFile(jsonFile(restarted, 'ac.json'));
+  assert.deepEqual(imported.samples.map((sample) => sample.lap), [2, 0, 1]);
+
+  const backwards = acFixture();
+  backwards.samples[0].telemetry.lap = 2;
+  await assert.rejects(importSealedSessionFile(jsonFile(backwards, 'ac.json')),
+    /samples\[1\]\.telemetry\.lap must not decrease, except a reset to 0 on a session restart/);
+
+  const accRestart = accFixture();
+  accRestart.samples[0].telemetry.lap = 2;
+  accRestart.samples[1].telemetry.lap = 0;
+  await assert.rejects(importSealedSessionFile(jsonFile(accRestart, 'acc.json')), /samples\[1\]\.telemetry\.lap must not decrease$/);
+});
+
+test('a stored AC session with edited pauses, samples or source is rejected on reload', async () => {
+  const imported = await importSealedSessionFile(jsonFile(acFixture(), 'ac.json'));
+  for (const tamper of [
+    (session: Record<string, unknown>) => { session.pauseGaps = []; },
+    (session: Record<string, unknown>) => { delete session.pauseGaps; },
+    (session: Record<string, unknown>) => { (session.samples as Array<Record<string, unknown>>)[1].brake = 0; },
+    (session: Record<string, unknown>) => { session.simulator = 'Assetto Corsa Competizione'; },
+  ]) {
+    const storage = new MemoryStorage();
+    const store = new LocalSessionStore(storage);
+    store.save(imported);
+    const key = storage.key(0)!;
+    const changed = JSON.parse(storage.getItem(key)!);
+    tamper(changed);
+    storage.setItem(key, JSON.stringify(changed));
+    assert.equal(new LocalSessionStore(storage).list().length, 0);
+    assert.throws(() => store.save(changed), /SESSION_INTEGRITY_INVALID/u);
+  }
+});
+
+test('rejects malformed AC captures', async () => {
+  const cases: Array<[(capture: ReturnType<typeof acFixture>) => void, RegExp]> = [
+    [(c) => { c.runtime.ingest = 'udp'; }, /runtime\.ingest must equal shared_memory/],
+    [(c) => { c.runtime.receive_clock = 'python.time.time'; }, /runtime\.receive_clock must equal python\.time\.perf_counter/],
+    [(c) => { c.runtime.simulator = 'Assetto Corsa Competizione'; }, /runtime\.simulator must equal Assetto Corsa$/],
+    [(c) => { c.circuit.name = ''; }, /circuit\.name must be a non-empty string/],
+    [(c) => { c.samples[1].telemetry.brake = 1.2; }, /samples\[1\]\.telemetry\.brake must be between 0 and 1/],
+    [(c) => { c.samples[1].telemetry.throttle = -0.1; }, /samples\[1\]\.telemetry\.throttle must be between 0 and 1/],
+    [(c) => { c.samples[1].telemetry.spline = 1.5; }, /samples\[1\]\.telemetry\.spline must be between 0 and 1/],
+    [(c) => { c.samples[1].telemetry.speed_mps = -1; }, /speed_mps must be nonnegative/],
+    [(c) => { delete (c.samples[1].telemetry as Record<string, unknown>).steering; }, /steering must be a finite number/],
+    [(c) => { c.samples[1].telemetry.lap = 1.5; }, /lap must be an integer/],
+    [(c) => { c.samples[2].received_monotonic_s = 0.01667; }, /receive time must be nonnegative and strictly increasing/],
+    [(c) => { c.samples[2].sequence = 1; }, /sequence must be strictly increasing/],
+    [(c) => { c.outcome.sample_count = 4; }, /sample_count does not match samples/],
+    [(c) => { delete (c.outcome as Record<string, unknown>).pause_gaps; }, /outcome\.pause_gaps must be an array/],
+    [(c) => { c.outcome.pause_gaps[0].duration_s = 600; }, /pause_gaps exceed the session duration/],
+    [(c) => { (c.samples[2].telemetry as Record<string, unknown>).position = [1, 2]; }, /position has an unsupported vector length/],
+    [(c) => { c.samples = []; }, /samples must not be empty/],
+  ];
+  for (const [mutate, message] of cases) {
+    const capture = acFixture();
+    mutate(capture);
+    await assert.rejects(importSealedSessionFile(jsonFile(capture, 'ac.json')), message);
+  }
+  // An ACC file cannot pass as original AC, or the reverse.
+  const accAsAc = { ...accFixture(), source_kind: 'ac' };
+  await assert.rejects(importSealedSessionFile(jsonFile(accAsAc, 'x.json')), /runtime\.simulator must equal Assetto Corsa$/);
+  const acAsAcc = { ...acFixture(), source_kind: 'acc' };
+  await assert.rejects(importSealedSessionFile(jsonFile(acAsAcc, 'x.json')), /runtime\.simulator must equal Assetto Corsa Competizione/);
 });
