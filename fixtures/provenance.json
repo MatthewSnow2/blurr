@@ -197,5 +197,24 @@
     "distribution": "Apache-2.0",
     "fresh_live_stream": false,
     "physical_hardware_capture": false
+  },
+  {
+    "file": "ac-laguna-seca-first-240.json",
+    "path": "fixtures/ac-laguna-seca-first-240.json",
+    "sha256": "d75ee4151a4752adc47241c1d3b4162ebd521920001ade6d33788b600fe0a83b",
+    "kind": "trimmed_recorded_assetto_corsa_laguna_seca",
+    "dataset_class": "recorded_simulator_capture",
+    "label": "Recorded Assetto Corsa capture, trimmed: first 240 samples of a Laguna Seca drive (ks_ferrari_488_gt3), car stationary",
+    "session_canonical_sha256": "9d86292d04125a6fdf5da712defd7207a9c115ddbf44945727df78e0df5b4b7b",
+    "recorded_utc": "2026-12-03T03:58:08.846342Z",
+    "trimmed_from": {
+      "file": "ac-session-20261202-215808.json",
+      "sha256": "10d622664c9c6f91d4cca0a0e7ae64d05642941d2a7b1379530676cd11272655",
+      "sample_count": 22683,
+      "note": "First 240 samples kept unchanged. outcome.sample_count set to 240, pause_gaps emptied (the only pause starts at 183 s), laps cut to one segment ending at the last kept sample. The raw row count for the kept window is not recoverable from the export, so source_row_count is set to the kept sample count."
+    },
+    "distribution": "Apache-2.0",
+    "fresh_live_stream": false,
+    "physical_hardware_capture": false
   }
 ]

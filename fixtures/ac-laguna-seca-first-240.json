@@ -1,0 +1,5326 @@
+{
+  "schema_version": "blurr.telemetry-session.v1",
+  "source_kind": "ac",
+  "status": "sealed",
+  "captured_at_utc": "2026-12-03T03:58:08.846342Z",
+  "runtime": {
+    "simulator": "Assetto Corsa",
+    "receive_clock": "python.time.perf_counter",
+    "ingest": "shared_memory",
+    "export_rate_hz": 60.0,
+    "observed_source_rate_hz": 333.34,
+    "units": {
+      "speed_mps": "m/s (from speed_kmh / 3.6)",
+      "throttle": "0..1",
+      "brake": "0..1",
+      "steering": "source unit (AC steerAngle), range and sign not verified",
+      "gear_raw": "AC raw gear (Kunos docs: 0 reverse, 1 neutral, 2 first); not verified live",
+      "spline": "normalized track position 0..1"
+    },
+    "source_file": "last.jsonl"
+  },
+  "circuit": {
+    "name": "ks_laguna_seca"
+  },
+  "vehicle": {
+    "model": "ks_ferrari_488_gt3"
+  },
+  "outcome": {
+    "sample_count": 240,
+    "source_row_count": 240,
+    "dropped_frames": 0,
+    "pause_gaps": [],
+    "laps": [
+      {
+        "segment": 0,
+        "lap_index": 0,
+        "start_s": 0.0,
+        "end_s": 3.98407,
+        "complete": false,
+        "valid": null
+      }
+    ]
+  },
+  "samples": [
+    {
+      "sequence": 0,
+      "received_monotonic_s": 0.0,
+      "telemetry": {
+        "speed_mps": 0.0005747436726879742,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285420,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018693923950195,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304996609687805
+      }
+    },
+    {
+      "sequence": 1,
+      "received_monotonic_s": 0.01878,
+      "telemetry": {
+        "speed_mps": 0.00045370100350636576,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285447,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018693923950195,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305040717124939
+      }
+    },
+    {
+      "sequence": 2,
+      "received_monotonic_s": 0.03341,
+      "telemetry": {
+        "speed_mps": 0.00047436045456884633,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285462,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018693923950195,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305051445960999
+      }
+    },
+    {
+      "sequence": 3,
+      "received_monotonic_s": 0.0511,
+      "telemetry": {
+        "speed_mps": 0.0008530738220239679,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285480,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018692970275879,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305087804794312
+      }
+    },
+    {
+      "sequence": 4,
+      "received_monotonic_s": 0.06672,
+      "telemetry": {
+        "speed_mps": 0.0007757615013461973,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285495,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018692970275879,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305111646652222
+      }
+    },
+    {
+      "sequence": 5,
+      "received_monotonic_s": 0.08443,
+      "telemetry": {
+        "speed_mps": 0.0006339820619258615,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285510,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018693923950195,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305137276649475
+      }
+    },
+    {
+      "sequence": 6,
+      "received_monotonic_s": 0.10208,
+      "telemetry": {
+        "speed_mps": 0.0012442587305688195,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285528,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018692970275879,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305118799209595
+      }
+    },
+    {
+      "sequence": 7,
+      "received_monotonic_s": 0.11768,
+      "telemetry": {
+        "speed_mps": 0.0008917239028960466,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285543,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018692970275879,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305108070373535
+      }
+    },
+    {
+      "sequence": 8,
+      "received_monotonic_s": 0.13537,
+      "telemetry": {
+        "speed_mps": 0.0012544101466321282,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285561,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018693923950195,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305148601531982
+      }
+    },
+    {
+      "sequence": 9,
+      "received_monotonic_s": 0.15097,
+      "telemetry": {
+        "speed_mps": 0.0007803668914776709,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285576,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018694877624512,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305177211761475
+      }
+    },
+    {
+      "sequence": 10,
+      "received_monotonic_s": 0.16864,
+      "telemetry": {
+        "speed_mps": 0.0012370713779495822,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285594,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018696784973145,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305152773857117
+      }
+    },
+    {
+      "sequence": 11,
+      "received_monotonic_s": 0.18632,
+      "telemetry": {
+        "speed_mps": 0.0008952786447480321,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285609,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018697738647461,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305145621299744
+      }
+    },
+    {
+      "sequence": 12,
+      "received_monotonic_s": 0.2021,
+      "telemetry": {
+        "speed_mps": 0.000664167520072725,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285627,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305072903633118
+      }
+    },
+    {
+      "sequence": 13,
+      "received_monotonic_s": 0.21708,
+      "telemetry": {
+        "speed_mps": 0.0006612512515857816,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285642,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305005550384521
+      }
+    },
+    {
+      "sequence": 14,
+      "received_monotonic_s": 0.23421,
+      "telemetry": {
+        "speed_mps": 0.000911016314704385,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285660,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305106282234192
+      }
+    },
+    {
+      "sequence": 15,
+      "received_monotonic_s": 0.25294,
+      "telemetry": {
+        "speed_mps": 0.0009279421970455183,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285675,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.63050776720047
+      }
+    },
+    {
+      "sequence": 16,
+      "received_monotonic_s": 0.26751,
+      "telemetry": {
+        "speed_mps": 0.000988656732564171,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285693,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305042505264282
+      }
+    },
+    {
+      "sequence": 17,
+      "received_monotonic_s": 0.28522,
+      "telemetry": {
+        "speed_mps": 0.0008963403524830937,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285711,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305070519447327
+      }
+    },
+    {
+      "sequence": 18,
+      "received_monotonic_s": 0.30084,
+      "telemetry": {
+        "speed_mps": 0.0009721449653928478,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285726,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305065155029297
+      }
+    },
+    {
+      "sequence": 19,
+      "received_monotonic_s": 0.31811,
+      "telemetry": {
+        "speed_mps": 0.0006758799362513754,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285744,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305112838745117
+      }
+    },
+    {
+      "sequence": 20,
+      "received_monotonic_s": 0.33371,
+      "telemetry": {
+        "speed_mps": 0.0007131911115720868,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285759,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305065155029297
+      }
+    },
+    {
+      "sequence": 21,
+      "received_monotonic_s": 0.35144,
+      "telemetry": {
+        "speed_mps": 0.0010632801180084546,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285777,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630508542060852
+      }
+    },
+    {
+      "sequence": 22,
+      "received_monotonic_s": 0.36917,
+      "telemetry": {
+        "speed_mps": 0.0005147569916314549,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285792,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305092573165894
+      }
+    },
+    {
+      "sequence": 23,
+      "received_monotonic_s": 0.38478,
+      "telemetry": {
+        "speed_mps": 0.00021597275109444227,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285810,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305099725723267
+      }
+    },
+    {
+      "sequence": 24,
+      "received_monotonic_s": 0.40247,
+      "telemetry": {
+        "speed_mps": 0.0005482227748466863,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285828,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305146813392639
+      }
+    },
+    {
+      "sequence": 25,
+      "received_monotonic_s": 0.4171,
+      "telemetry": {
+        "speed_mps": 0.0006874360971980625,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285843,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305274367332458
+      }
+    },
+    {
+      "sequence": 26,
+      "received_monotonic_s": 0.43576,
+      "telemetry": {
+        "speed_mps": 0.0011335451725042528,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285861,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305361390113831
+      }
+    },
+    {
+      "sequence": 27,
+      "received_monotonic_s": 0.45032,
+      "telemetry": {
+        "speed_mps": 0.0008191687649943762,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285876,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305423974990845
+      }
+    },
+    {
+      "sequence": 28,
+      "received_monotonic_s": 0.468,
+      "telemetry": {
+        "speed_mps": 0.0005984941445704963,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285894,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305397152900696
+      }
+    },
+    {
+      "sequence": 29,
+      "received_monotonic_s": 0.48361,
+      "telemetry": {
+        "speed_mps": 0.0005633590303154455,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285909,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305432915687561
+      }
+    },
+    {
+      "sequence": 30,
+      "received_monotonic_s": 0.50129,
+      "telemetry": {
+        "speed_mps": 0.0005908965572921766,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285927,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305449604988098
+      }
+    },
+    {
+      "sequence": 31,
+      "received_monotonic_s": 0.5169,
+      "telemetry": {
+        "speed_mps": 0.00047242323893846735,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285942,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305468678474426
+      }
+    },
+    {
+      "sequence": 32,
+      "received_monotonic_s": 0.53467,
+      "telemetry": {
+        "speed_mps": 0.00026112433665225073,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285960,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018706321716309,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305347681045532
+      }
+    },
+    {
+      "sequence": 33,
+      "received_monotonic_s": 0.55231,
+      "telemetry": {
+        "speed_mps": 0.0009927352140140203,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285978,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305328607559204
+      }
+    },
+    {
+      "sequence": 34,
+      "received_monotonic_s": 0.5669,
+      "telemetry": {
+        "speed_mps": 0.0005471282121207978,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 285993,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018706321716309,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630527138710022
+      }
+    },
+    {
+      "sequence": 35,
+      "received_monotonic_s": 0.58559,
+      "telemetry": {
+        "speed_mps": 0.0007849510681505004,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286011,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305292844772339
+      }
+    },
+    {
+      "sequence": 36,
+      "received_monotonic_s": 0.60012,
+      "telemetry": {
+        "speed_mps": 0.0006592455449410611,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286026,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305275559425354
+      }
+    },
+    {
+      "sequence": 37,
+      "received_monotonic_s": 0.61886,
+      "telemetry": {
+        "speed_mps": 0.0005638836106906334,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286044,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305261850357056
+      }
+    },
+    {
+      "sequence": 38,
+      "received_monotonic_s": 0.63341,
+      "telemetry": {
+        "speed_mps": 0.0010460440535098314,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286059,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305251121520996
+      }
+    },
+    {
+      "sequence": 39,
+      "received_monotonic_s": 0.65116,
+      "telemetry": {
+        "speed_mps": 0.0002680035120445407,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286077,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305215954780579
+      }
+    },
+    {
+      "sequence": 40,
+      "received_monotonic_s": 0.66682,
+      "telemetry": {
+        "speed_mps": 0.0005639411069245802,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286092,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305239200592041
+      }
+    },
+    {
+      "sequence": 41,
+      "received_monotonic_s": 0.68454,
+      "telemetry": {
+        "speed_mps": 0.0009062092673654357,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286110,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018706321716309,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630530595779419
+      }
+    },
+    {
+      "sequence": 42,
+      "received_monotonic_s": 0.7023,
+      "telemetry": {
+        "speed_mps": 0.00005343951569456193,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286128,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305328607559204
+      }
+    },
+    {
+      "sequence": 43,
+      "received_monotonic_s": 0.71786,
+      "telemetry": {
+        "speed_mps": 0.0009479461651709344,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286143,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305298209190369
+      }
+    },
+    {
+      "sequence": 44,
+      "received_monotonic_s": 0.73552,
+      "telemetry": {
+        "speed_mps": 0.0010877345792121356,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286161,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305304765701294
+      }
+    },
+    {
+      "sequence": 45,
+      "received_monotonic_s": 0.75008,
+      "telemetry": {
+        "speed_mps": 0.0007827851610879103,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286176,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305341720581055
+      }
+    },
+    {
+      "sequence": 46,
+      "received_monotonic_s": 0.76876,
+      "telemetry": {
+        "speed_mps": 0.0010604921004010572,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286194,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305291056632996
+      }
+    },
+    {
+      "sequence": 47,
+      "received_monotonic_s": 0.78644,
+      "telemetry": {
+        "speed_mps": 0.0015097357229226164,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286209,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305355429649353
+      }
+    },
+    {
+      "sequence": 48,
+      "received_monotonic_s": 0.80105,
+      "telemetry": {
+        "speed_mps": 0.0013368455175724295,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286227,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305405497550964
+      }
+    },
+    {
+      "sequence": 49,
+      "received_monotonic_s": 0.81667,
+      "telemetry": {
+        "speed_mps": 0.0011397476515008344,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286245,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305378675460815
+      }
+    },
+    {
+      "sequence": 50,
+      "received_monotonic_s": 0.83431,
+      "telemetry": {
+        "speed_mps": 0.0005419445612157384,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286260,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305374503135681
+      }
+    },
+    {
+      "sequence": 51,
+      "received_monotonic_s": 0.852,
+      "telemetry": {
+        "speed_mps": 0.0007408369047981169,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286278,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305393576622009
+      }
+    },
+    {
+      "sequence": 52,
+      "received_monotonic_s": 0.86755,
+      "telemetry": {
+        "speed_mps": 0.0006679880122343699,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286293,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305385231971741
+      }
+    },
+    {
+      "sequence": 53,
+      "received_monotonic_s": 0.88518,
+      "telemetry": {
+        "speed_mps": 0.0007099900135977401,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286311,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630534827709198
+      }
+    },
+    {
+      "sequence": 54,
+      "received_monotonic_s": 0.90039,
+      "telemetry": {
+        "speed_mps": 0.0007053166498533554,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286326,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.63053959608078
+      }
+    },
+    {
+      "sequence": 55,
+      "received_monotonic_s": 0.91877,
+      "telemetry": {
+        "speed_mps": 0.0005796759311730663,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286344,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305432915687561
+      }
+    },
+    {
+      "sequence": 56,
+      "received_monotonic_s": 0.93337,
+      "telemetry": {
+        "speed_mps": 0.0011809018906205893,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286359,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305408477783203
+      }
+    },
+    {
+      "sequence": 57,
+      "received_monotonic_s": 0.95105,
+      "telemetry": {
+        "speed_mps": 0.0010580167872831225,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286377,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305347681045532
+      }
+    },
+    {
+      "sequence": 58,
+      "received_monotonic_s": 0.96668,
+      "telemetry": {
+        "speed_mps": 0.0005790363583299848,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286392,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305314898490906
+      }
+    },
+    {
+      "sequence": 59,
+      "received_monotonic_s": 0.98439,
+      "telemetry": {
+        "speed_mps": 0.0008953716476551361,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286413,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305339932441711
+      }
+    },
+    {
+      "sequence": 60,
+      "received_monotonic_s": 1.00206,
+      "telemetry": {
+        "speed_mps": 0.0004253320447686646,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286431,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305354237556458
+      }
+    },
+    {
+      "sequence": 61,
+      "received_monotonic_s": 1.01766,
+      "telemetry": {
+        "speed_mps": 0.0014196792876140939,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286440,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305364370346069
+      }
+    },
+    {
+      "sequence": 62,
+      "received_monotonic_s": 1.03534,
+      "telemetry": {
+        "speed_mps": 0.0007955828267667028,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286461,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630535900592804
+      }
+    },
+    {
+      "sequence": 63,
+      "received_monotonic_s": 1.05091,
+      "telemetry": {
+        "speed_mps": 0.0004929197408879796,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286479,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305368542671204
+      }
+    },
+    {
+      "sequence": 64,
+      "received_monotonic_s": 1.06858,
+      "telemetry": {
+        "speed_mps": 0.0007280464180641704,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286491,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305379271507263
+      }
+    },
+    {
+      "sequence": 65,
+      "received_monotonic_s": 1.08627,
+      "telemetry": {
+        "speed_mps": 0.0007233088965424233,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286512,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305392980575562
+      }
+    },
+    {
+      "sequence": 66,
+      "received_monotonic_s": 1.10186,
+      "telemetry": {
+        "speed_mps": 0.0006671216882144412,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286530,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305396556854248
+      }
+    },
+    {
+      "sequence": 67,
+      "received_monotonic_s": 1.1196,
+      "telemetry": {
+        "speed_mps": 0.0002298127704610427,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286542,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305412650108337
+      }
+    },
+    {
+      "sequence": 68,
+      "received_monotonic_s": 1.13412,
+      "telemetry": {
+        "speed_mps": 0.00027116185972570546,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286563,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305384039878845
+      }
+    },
+    {
+      "sequence": 69,
+      "received_monotonic_s": 1.15291,
+      "telemetry": {
+        "speed_mps": 0.0006497789743459887,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286581,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630538821220398
+      }
+    },
+    {
+      "sequence": 70,
+      "received_monotonic_s": 1.16753,
+      "telemetry": {
+        "speed_mps": 0.0004246964494490789,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286590,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305340528488159
+      }
+    },
+    {
+      "sequence": 71,
+      "received_monotonic_s": 1.18521,
+      "telemetry": {
+        "speed_mps": 0.0009615872598563631,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286611,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305396556854248
+      }
+    },
+    {
+      "sequence": 72,
+      "received_monotonic_s": 1.20086,
+      "telemetry": {
+        "speed_mps": 0.00012496312491647486,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286632,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305332183837891
+      }
+    },
+    {
+      "sequence": 73,
+      "received_monotonic_s": 1.21854,
+      "telemetry": {
+        "speed_mps": 0.00024241464820483493,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286641,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305322647094727
+      }
+    },
+    {
+      "sequence": 74,
+      "received_monotonic_s": 1.23623,
+      "telemetry": {
+        "speed_mps": 0.0005275568562663264,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286662,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630530059337616
+      }
+    },
+    {
+      "sequence": 75,
+      "received_monotonic_s": 1.25189,
+      "telemetry": {
+        "speed_mps": 0.00037091247375226684,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286680,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305373311042786
+      }
+    },
+    {
+      "sequence": 76,
+      "received_monotonic_s": 1.26961,
+      "telemetry": {
+        "speed_mps": 0.0002833338738936517,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286692,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305332779884338
+      }
+    },
+    {
+      "sequence": 77,
+      "received_monotonic_s": 1.28423,
+      "telemetry": {
+        "speed_mps": 0.0005352778114481933,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286713,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305278539657593
+      }
+    },
+    {
+      "sequence": 78,
+      "received_monotonic_s": 1.30295,
+      "telemetry": {
+        "speed_mps": 0.0006089909260885583,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286731,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305304765701294
+      }
+    },
+    {
+      "sequence": 79,
+      "received_monotonic_s": 1.31756,
+      "telemetry": {
+        "speed_mps": 0.0010591850150376558,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286746,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305328607559204
+      }
+    },
+    {
+      "sequence": 80,
+      "received_monotonic_s": 1.33532,
+      "telemetry": {
+        "speed_mps": 0.0013448854183985128,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286761,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305314302444458
+      }
+    },
+    {
+      "sequence": 81,
+      "received_monotonic_s": 1.35101,
+      "telemetry": {
+        "speed_mps": 0.0007137733175315791,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286779,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305302977561951
+      }
+    },
+    {
+      "sequence": 82,
+      "received_monotonic_s": 1.36877,
+      "telemetry": {
+        "speed_mps": 0.0006533590041928821,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286794,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305316686630249
+      }
+    },
+    {
+      "sequence": 83,
+      "received_monotonic_s": 1.38339,
+      "telemetry": {
+        "speed_mps": 0.001208120568965872,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286809,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305308938026428
+      }
+    },
+    {
+      "sequence": 84,
+      "received_monotonic_s": 1.40112,
+      "telemetry": {
+        "speed_mps": 0.0007302460208949115,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286827,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630530595779419
+      }
+    },
+    {
+      "sequence": 85,
+      "received_monotonic_s": 1.41676,
+      "telemetry": {
+        "speed_mps": 0.0005707997802851929,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286842,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305258274078369
+      }
+    },
+    {
+      "sequence": 86,
+      "received_monotonic_s": 1.4345,
+      "telemetry": {
+        "speed_mps": 0.0009433831372815701,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286860,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018709182739258,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305273771286011
+      }
+    },
+    {
+      "sequence": 87,
+      "received_monotonic_s": 1.45228,
+      "telemetry": {
+        "speed_mps": 0.0007936260145571496,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286875,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018709182739258,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305269598960876
+      }
+    },
+    {
+      "sequence": 88,
+      "received_monotonic_s": 1.46791,
+      "telemetry": {
+        "speed_mps": 0.001529540168121457,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286893,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018709182739258,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305293440818787
+      }
+    },
+    {
+      "sequence": 89,
+      "received_monotonic_s": 1.48564,
+      "telemetry": {
+        "speed_mps": 0.00020065930180458559,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286911,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305314898490906
+      }
+    },
+    {
+      "sequence": 90,
+      "received_monotonic_s": 1.50025,
+      "telemetry": {
+        "speed_mps": 0.0010233438418557246,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286926,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305326223373413
+      }
+    },
+    {
+      "sequence": 91,
+      "received_monotonic_s": 1.51795,
+      "telemetry": {
+        "speed_mps": 0.0009995834746708472,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286944,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305292248725891
+      }
+    },
+    {
+      "sequence": 92,
+      "received_monotonic_s": 1.53365,
+      "telemetry": {
+        "speed_mps": 0.0007549878985931475,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286959,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305291652679443
+      }
+    },
+    {
+      "sequence": 93,
+      "received_monotonic_s": 1.55143,
+      "telemetry": {
+        "speed_mps": 0.0007943381529508366,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286977,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305314302444458
+      }
+    },
+    {
+      "sequence": 94,
+      "received_monotonic_s": 1.56916,
+      "telemetry": {
+        "speed_mps": 0.0005054258831983639,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 286992,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018710136413574,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305233836174011
+      }
+    },
+    {
+      "sequence": 95,
+      "received_monotonic_s": 1.5848,
+      "telemetry": {
+        "speed_mps": 0.000530524444507642,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287010,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871109008789,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305199265480042
+      }
+    },
+    {
+      "sequence": 96,
+      "received_monotonic_s": 1.60255,
+      "telemetry": {
+        "speed_mps": 0.0006677899121617278,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287025,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305130124092102
+      }
+    },
+    {
+      "sequence": 97,
+      "received_monotonic_s": 1.61719,
+      "telemetry": {
+        "speed_mps": 0.0010228253409473433,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287043,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305094361305237
+      }
+    },
+    {
+      "sequence": 98,
+      "received_monotonic_s": 1.63585,
+      "telemetry": {
+        "speed_mps": 0.0011371408537444142,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287061,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305124163627625
+      }
+    },
+    {
+      "sequence": 99,
+      "received_monotonic_s": 1.65039,
+      "telemetry": {
+        "speed_mps": 0.0008994858944788575,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287076,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305137872695923
+      }
+    },
+    {
+      "sequence": 100,
+      "received_monotonic_s": 1.66807,
+      "telemetry": {
+        "speed_mps": 0.0009374911638183726,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287094,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305063962936401
+      }
+    },
+    {
+      "sequence": 101,
+      "received_monotonic_s": 1.68371,
+      "telemetry": {
+        "speed_mps": 0.0008260723876042499,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287109,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305071711540222
+      }
+    },
+    {
+      "sequence": 102,
+      "received_monotonic_s": 1.70138,
+      "telemetry": {
+        "speed_mps": 0.0003830414627575212,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287127,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305021047592163
+      }
+    },
+    {
+      "sequence": 103,
+      "received_monotonic_s": 1.71913,
+      "telemetry": {
+        "speed_mps": 0.0010067509720101953,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287145,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304959058761597
+      }
+    },
+    {
+      "sequence": 104,
+      "received_monotonic_s": 1.73472,
+      "telemetry": {
+        "speed_mps": 0.0007255579112097621,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287160,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304879784584045
+      }
+    },
+    {
+      "sequence": 105,
+      "received_monotonic_s": 1.75238,
+      "telemetry": {
+        "speed_mps": 0.00036844511568132375,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287178,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304820775985718
+      }
+    },
+    {
+      "sequence": 106,
+      "received_monotonic_s": 1.76797,
+      "telemetry": {
+        "speed_mps": 0.0002813502861600783,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287193,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630487859249115
+      }
+    },
+    {
+      "sequence": 107,
+      "received_monotonic_s": 1.7857,
+      "telemetry": {
+        "speed_mps": 0.0009805579773253864,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287211,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630492627620697
+      }
+    },
+    {
+      "sequence": 108,
+      "received_monotonic_s": 1.80026,
+      "telemetry": {
+        "speed_mps": 0.00017567482751069797,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287226,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304858922958374
+      }
+    },
+    {
+      "sequence": 109,
+      "received_monotonic_s": 1.81798,
+      "telemetry": {
+        "speed_mps": 0.00032235001627769735,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287244,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304873824119568
+      }
+    },
+    {
+      "sequence": 110,
+      "received_monotonic_s": 1.83358,
+      "telemetry": {
+        "speed_mps": 0.0005070545335507228,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287259,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304848790168762
+      }
+    },
+    {
+      "sequence": 111,
+      "received_monotonic_s": 1.85128,
+      "telemetry": {
+        "speed_mps": 0.0005513247904471225,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287277,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304916143417358
+      }
+    },
+    {
+      "sequence": 112,
+      "received_monotonic_s": 1.86693,
+      "telemetry": {
+        "speed_mps": 0.0004600488723048733,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287292,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304958462715149
+      }
+    },
+    {
+      "sequence": 113,
+      "received_monotonic_s": 1.88466,
+      "telemetry": {
+        "speed_mps": 0.00027877631105689536,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287310,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630490779876709
+      }
+    },
+    {
+      "sequence": 114,
+      "received_monotonic_s": 1.90234,
+      "telemetry": {
+        "speed_mps": 0.0008029526927404933,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287328,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304876804351807
+      }
+    },
+    {
+      "sequence": 115,
+      "received_monotonic_s": 1.91695,
+      "telemetry": {
+        "speed_mps": 0.0008616326764846841,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287343,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304912567138672
+      }
+    },
+    {
+      "sequence": 116,
+      "received_monotonic_s": 1.93573,
+      "telemetry": {
+        "speed_mps": 0.000986160076637235,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287361,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304875016212463
+      }
+    },
+    {
+      "sequence": 117,
+      "received_monotonic_s": 1.95026,
+      "telemetry": {
+        "speed_mps": 0.0016020578590946065,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287376,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304913759231567
+      }
+    },
+    {
+      "sequence": 118,
+      "received_monotonic_s": 1.96795,
+      "telemetry": {
+        "speed_mps": 0.0005533727946587735,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287394,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304925084114075
+      }
+    },
+    {
+      "sequence": 119,
+      "received_monotonic_s": 1.98358,
+      "telemetry": {
+        "speed_mps": 0.0011878705117851496,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287409,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712997436523,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304904818534851
+      }
+    },
+    {
+      "sequence": 120,
+      "received_monotonic_s": 2.00121,
+      "telemetry": {
+        "speed_mps": 0.00008852808807407402,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287427,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630500316619873
+      }
+    },
+    {
+      "sequence": 121,
+      "received_monotonic_s": 2.01684,
+      "telemetry": {
+        "speed_mps": 0.0007407949952822592,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287445,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305059194564819
+      }
+    },
+    {
+      "sequence": 122,
+      "received_monotonic_s": 2.03455,
+      "telemetry": {
+        "speed_mps": 0.0005639434352310167,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287460,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305062770843506
+      }
+    },
+    {
+      "sequence": 123,
+      "received_monotonic_s": 2.05221,
+      "telemetry": {
+        "speed_mps": 0.0005311566443803409,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287478,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305011510848999
+      }
+    },
+    {
+      "sequence": 124,
+      "received_monotonic_s": 2.06783,
+      "telemetry": {
+        "speed_mps": 0.00039303303411644365,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287493,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304925084114075
+      }
+    },
+    {
+      "sequence": 125,
+      "received_monotonic_s": 2.08551,
+      "telemetry": {
+        "speed_mps": 0.0014493173350476555,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287511,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304877400398254
+      }
+    },
+    {
+      "sequence": 126,
+      "received_monotonic_s": 2.10011,
+      "telemetry": {
+        "speed_mps": 0.0008697114470932218,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287526,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304937601089478
+      }
+    },
+    {
+      "sequence": 127,
+      "received_monotonic_s": 2.11891,
+      "telemetry": {
+        "speed_mps": 0.0008810270163747999,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287544,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304961442947388
+      }
+    },
+    {
+      "sequence": 128,
+      "received_monotonic_s": 2.13334,
+      "telemetry": {
+        "speed_mps": 0.000981085791459514,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287559,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304990649223328
+      }
+    },
+    {
+      "sequence": 129,
+      "received_monotonic_s": 2.1517,
+      "telemetry": {
+        "speed_mps": 0.00027140395508872136,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287577,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304959058761597
+      }
+    },
+    {
+      "sequence": 130,
+      "received_monotonic_s": 2.1694,
+      "telemetry": {
+        "speed_mps": 0.000662115829375883,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287595,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304966807365417
+      }
+    },
+    {
+      "sequence": 131,
+      "received_monotonic_s": 2.18399,
+      "telemetry": {
+        "speed_mps": 0.0006159947952255607,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287610,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305028796195984
+      }
+    },
+    {
+      "sequence": 132,
+      "received_monotonic_s": 2.20279,
+      "telemetry": {
+        "speed_mps": 0.001159456894836492,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287628,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712997436523,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305027008056641
+      }
+    },
+    {
+      "sequence": 133,
+      "received_monotonic_s": 2.2174,
+      "telemetry": {
+        "speed_mps": 0.0007276784809720184,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287643,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712997436523,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6305015087127686
+      }
+    },
+    {
+      "sequence": 134,
+      "received_monotonic_s": 2.23509,
+      "telemetry": {
+        "speed_mps": 0.00023618625063035224,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287661,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712997436523,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304957866668701
+      }
+    },
+    {
+      "sequence": 135,
+      "received_monotonic_s": 2.2507,
+      "telemetry": {
+        "speed_mps": 0.00022202568490886025,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287676,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304823756217957
+      }
+    },
+    {
+      "sequence": 136,
+      "received_monotonic_s": 2.26844,
+      "telemetry": {
+        "speed_mps": 0.0009756301167524523,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287694,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871109008789,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304901838302612
+      }
+    },
+    {
+      "sequence": 137,
+      "received_monotonic_s": 2.28625,
+      "telemetry": {
+        "speed_mps": 0.000673547490603394,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287712,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018709182739258,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304822564125061
+      }
+    },
+    {
+      "sequence": 138,
+      "received_monotonic_s": 2.30183,
+      "telemetry": {
+        "speed_mps": 0.0007890514098107815,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287727,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018708229064941,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304786801338196
+      }
+    },
+    {
+      "sequence": 139,
+      "received_monotonic_s": 2.31958,
+      "telemetry": {
+        "speed_mps": 0.0007114131262318955,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287745,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304740905761719
+      }
+    },
+    {
+      "sequence": 140,
+      "received_monotonic_s": 2.33415,
+      "telemetry": {
+        "speed_mps": 0.0003435737582751446,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287760,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018707275390625,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304701566696167
+      }
+    },
+    {
+      "sequence": 141,
+      "received_monotonic_s": 2.35284,
+      "telemetry": {
+        "speed_mps": 0.0004263514872743852,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287781,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304740309715271
+      }
+    },
+    {
+      "sequence": 142,
+      "received_monotonic_s": 2.36742,
+      "telemetry": {
+        "speed_mps": 0.0007807174956219064,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287790,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304702758789062
+      }
+    },
+    {
+      "sequence": 143,
+      "received_monotonic_s": 2.38511,
+      "telemetry": {
+        "speed_mps": 0.0007270695641636848,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287811,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304785013198853
+      }
+    },
+    {
+      "sequence": 144,
+      "received_monotonic_s": 2.40074,
+      "telemetry": {
+        "speed_mps": 0.0008647853327501151,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287829,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304789781570435
+      }
+    },
+    {
+      "sequence": 145,
+      "received_monotonic_s": 2.41852,
+      "telemetry": {
+        "speed_mps": 0.0008182531584882074,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287841,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304711699485779
+      }
+    },
+    {
+      "sequence": 146,
+      "received_monotonic_s": 2.43623,
+      "telemetry": {
+        "speed_mps": 0.0010197711849792136,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287862,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304579377174377
+      }
+    },
+    {
+      "sequence": 147,
+      "received_monotonic_s": 2.45182,
+      "telemetry": {
+        "speed_mps": 0.0013789550090829532,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287880,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304636001586914
+      }
+    },
+    {
+      "sequence": 148,
+      "received_monotonic_s": 2.46949,
+      "telemetry": {
+        "speed_mps": 0.0010676758312102822,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287889,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304606795310974
+      }
+    },
+    {
+      "sequence": 149,
+      "received_monotonic_s": 2.48409,
+      "telemetry": {
+        "speed_mps": 0.0006709870649501681,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287913,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304594874382019
+      }
+    },
+    {
+      "sequence": 150,
+      "received_monotonic_s": 2.50284,
+      "telemetry": {
+        "speed_mps": 0.001680905180465844,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287931,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304581165313721
+      }
+    },
+    {
+      "sequence": 151,
+      "received_monotonic_s": 2.51737,
+      "telemetry": {
+        "speed_mps": 0.000788804091927078,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287931,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304642558097839
+      }
+    },
+    {
+      "sequence": 152,
+      "received_monotonic_s": 2.53507,
+      "telemetry": {
+        "speed_mps": 0.0005508489751567444,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287964,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630458414554596
+      }
+    },
+    {
+      "sequence": 153,
+      "received_monotonic_s": 2.55069,
+      "telemetry": {
+        "speed_mps": 0.0003929101836143268,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287979,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304565668106079
+      }
+    },
+    {
+      "sequence": 154,
+      "received_monotonic_s": 2.56844,
+      "telemetry": {
+        "speed_mps": 0.0004593092792977889,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 287997,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304565072059631
+      }
+    },
+    {
+      "sequence": 155,
+      "received_monotonic_s": 2.58617,
+      "telemetry": {
+        "speed_mps": 0.0006910021572063366,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288012,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304560899734497
+      }
+    },
+    {
+      "sequence": 156,
+      "received_monotonic_s": 2.60185,
+      "telemetry": {
+        "speed_mps": 0.0011982006900426415,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288027,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304572224617004
+      }
+    },
+    {
+      "sequence": 157,
+      "received_monotonic_s": 2.61977,
+      "telemetry": {
+        "speed_mps": 0.0009831931674852967,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288042,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304640173912048
+      }
+    },
+    {
+      "sequence": 158,
+      "received_monotonic_s": 2.63428,
+      "telemetry": {
+        "speed_mps": 0.001284035776431362,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288060,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304650902748108
+      }
+    },
+    {
+      "sequence": 159,
+      "received_monotonic_s": 2.65293,
+      "telemetry": {
+        "speed_mps": 0.00048772399572448596,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288075,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304649114608765
+      }
+    },
+    {
+      "sequence": 160,
+      "received_monotonic_s": 2.66752,
+      "telemetry": {
+        "speed_mps": 0.000677320187807911,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288093,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870059967041,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630461573600769
+      }
+    },
+    {
+      "sequence": 161,
+      "received_monotonic_s": 2.68527,
+      "telemetry": {
+        "speed_mps": 0.00036098169706140953,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288111,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304616928100586
+      }
+    },
+    {
+      "sequence": 162,
+      "received_monotonic_s": 2.70087,
+      "telemetry": {
+        "speed_mps": 0.00009091414944527464,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288126,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304575800895691
+      }
+    },
+    {
+      "sequence": 163,
+      "received_monotonic_s": 2.71861,
+      "telemetry": {
+        "speed_mps": 0.0011779590406351618,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288144,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304538249969482
+      }
+    },
+    {
+      "sequence": 164,
+      "received_monotonic_s": 2.73624,
+      "telemetry": {
+        "speed_mps": 0.0006932937928164998,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288159,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630448579788208
+      }
+    },
+    {
+      "sequence": 165,
+      "received_monotonic_s": 2.75182,
+      "telemetry": {
+        "speed_mps": 0.0011667900253087282,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288177,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304437518119812
+      }
+    },
+    {
+      "sequence": 166,
+      "received_monotonic_s": 2.76952,
+      "telemetry": {
+        "speed_mps": 0.00025687773207512993,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288192,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018697738647461,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630445122718811
+      }
+    },
+    {
+      "sequence": 167,
+      "received_monotonic_s": 2.78409,
+      "telemetry": {
+        "speed_mps": 0.0004533797295557128,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288210,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018698692321777,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304457783699036
+      }
+    },
+    {
+      "sequence": 168,
+      "received_monotonic_s": 2.80285,
+      "telemetry": {
+        "speed_mps": 0.0005170202671757175,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288225,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018697738647461,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304483413696289
+      }
+    },
+    {
+      "sequence": 169,
+      "received_monotonic_s": 2.81746,
+      "telemetry": {
+        "speed_mps": 0.00028187179446427356,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288243,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018697738647461,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304540038108826
+      }
+    },
+    {
+      "sequence": 170,
+      "received_monotonic_s": 2.83516,
+      "telemetry": {
+        "speed_mps": 0.00150489905435178,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288261,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018697738647461,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304481029510498
+      }
+    },
+    {
+      "sequence": 171,
+      "received_monotonic_s": 2.85077,
+      "telemetry": {
+        "speed_mps": 0.001497403330480059,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288276,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304500102996826
+      }
+    },
+    {
+      "sequence": 172,
+      "received_monotonic_s": 2.86849,
+      "telemetry": {
+        "speed_mps": 0.0001104200863563973,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288294,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304529905319214
+      }
+    },
+    {
+      "sequence": 173,
+      "received_monotonic_s": 2.8862,
+      "telemetry": {
+        "speed_mps": 0.0011908207347409592,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288309,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304551362991333
+      }
+    },
+    {
+      "sequence": 174,
+      "received_monotonic_s": 2.90182,
+      "telemetry": {
+        "speed_mps": 0.0008885700178022186,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288327,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304634213447571
+      }
+    },
+    {
+      "sequence": 175,
+      "received_monotonic_s": 2.91948,
+      "telemetry": {
+        "speed_mps": 0.0015505003587653239,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288342,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304669380187988
+      }
+    },
+    {
+      "sequence": 176,
+      "received_monotonic_s": 2.934,
+      "telemetry": {
+        "speed_mps": 0.0008112831144697136,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288360,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018699645996094,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630467414855957
+      }
+    },
+    {
+      "sequence": 177,
+      "received_monotonic_s": 2.95271,
+      "telemetry": {
+        "speed_mps": 0.0013952720392909315,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288378,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304666996002197
+      }
+    },
+    {
+      "sequence": 178,
+      "received_monotonic_s": 2.96727,
+      "telemetry": {
+        "speed_mps": 0.001317461072984669,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288393,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304616332054138
+      }
+    },
+    {
+      "sequence": 179,
+      "received_monotonic_s": 2.98493,
+      "telemetry": {
+        "speed_mps": 0.0004288185219694343,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288411,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304677128791809
+      }
+    },
+    {
+      "sequence": 180,
+      "received_monotonic_s": 3.00051,
+      "telemetry": {
+        "speed_mps": 0.0006913233988194002,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288426,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304637789726257
+      }
+    },
+    {
+      "sequence": 181,
+      "received_monotonic_s": 3.01816,
+      "telemetry": {
+        "speed_mps": 0.0007154078533252081,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288444,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630465567111969
+      }
+    },
+    {
+      "sequence": 182,
+      "received_monotonic_s": 3.03372,
+      "telemetry": {
+        "speed_mps": 0.001042628169266714,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288459,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304620504379272
+      }
+    },
+    {
+      "sequence": 183,
+      "received_monotonic_s": 3.05137,
+      "telemetry": {
+        "speed_mps": 0.0014829921484407452,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288477,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304623484611511
+      }
+    },
+    {
+      "sequence": 184,
+      "received_monotonic_s": 3.06906,
+      "telemetry": {
+        "speed_mps": 0.0009630862364752425,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288492,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018701553344727,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630467414855957
+      }
+    },
+    {
+      "sequence": 185,
+      "received_monotonic_s": 3.08465,
+      "telemetry": {
+        "speed_mps": 0.0011800365367283423,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288510,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304687857627869
+      }
+    },
+    {
+      "sequence": 186,
+      "received_monotonic_s": 3.10239,
+      "telemetry": {
+        "speed_mps": 0.001663557874659697,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288528,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304652094841003
+      }
+    },
+    {
+      "sequence": 187,
+      "received_monotonic_s": 3.11694,
+      "telemetry": {
+        "speed_mps": 0.001561431110733085,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288543,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304701566696167
+      }
+    },
+    {
+      "sequence": 188,
+      "received_monotonic_s": 3.13567,
+      "telemetry": {
+        "speed_mps": 0.0005673851248704725,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288561,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018702507019043,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304642558097839
+      }
+    },
+    {
+      "sequence": 189,
+      "received_monotonic_s": 3.15022,
+      "telemetry": {
+        "speed_mps": 0.0009831039804137414,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288576,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304649114608765
+      }
+    },
+    {
+      "sequence": 190,
+      "received_monotonic_s": 3.16892,
+      "telemetry": {
+        "speed_mps": 0.001365329630465971,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288594,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304660439491272
+      }
+    },
+    {
+      "sequence": 191,
+      "received_monotonic_s": 3.18349,
+      "telemetry": {
+        "speed_mps": 0.0009857178277646501,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288609,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630464494228363
+      }
+    },
+    {
+      "sequence": 192,
+      "received_monotonic_s": 3.20116,
+      "telemetry": {
+        "speed_mps": 0.002025737323694759,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288627,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01870346069336,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630468487739563
+      }
+    },
+    {
+      "sequence": 193,
+      "received_monotonic_s": 3.21678,
+      "telemetry": {
+        "speed_mps": 0.0010454471662847532,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288645,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304712891578674
+      }
+    },
+    {
+      "sequence": 194,
+      "received_monotonic_s": 3.23445,
+      "telemetry": {
+        "speed_mps": 0.0010558751980877584,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288660,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304755806922913
+      }
+    },
+    {
+      "sequence": 195,
+      "received_monotonic_s": 3.25215,
+      "telemetry": {
+        "speed_mps": 0.0010155649700512488,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288678,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018704414367676,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630470335483551
+      }
+    },
+    {
+      "sequence": 196,
+      "received_monotonic_s": 3.26776,
+      "telemetry": {
+        "speed_mps": 0.0014972063298854562,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288693,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018705368041992,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304663419723511
+      }
+    },
+    {
+      "sequence": 197,
+      "received_monotonic_s": 3.28543,
+      "telemetry": {
+        "speed_mps": 0.0014073672031776772,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288711,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018706321716309,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304652690887451
+      }
+    },
+    {
+      "sequence": 198,
+      "received_monotonic_s": 3.30313,
+      "telemetry": {
+        "speed_mps": 0.002519888285961416,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288726,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018708229064941,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304575204849243
+      }
+    },
+    {
+      "sequence": 199,
+      "received_monotonic_s": 3.31876,
+      "telemetry": {
+        "speed_mps": 0.0021004782886140877,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288744,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018709182739258,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304513812065125
+      }
+    },
+    {
+      "sequence": 200,
+      "received_monotonic_s": 3.33649,
+      "telemetry": {
+        "speed_mps": 0.0013920603992624416,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288759,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871109008789,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630450963973999
+      }
+    },
+    {
+      "sequence": 201,
+      "received_monotonic_s": 3.35102,
+      "telemetry": {
+        "speed_mps": 0.0017418294575893215,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288777,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712043762207,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304463148117065
+      }
+    },
+    {
+      "sequence": 202,
+      "received_monotonic_s": 3.36973,
+      "telemetry": {
+        "speed_mps": 0.00147374644358125,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288795,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018712997436523,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304404139518738
+      }
+    },
+    {
+      "sequence": 203,
+      "received_monotonic_s": 3.38434,
+      "telemetry": {
+        "speed_mps": 0.0012110418174415827,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288810,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304444074630737
+      }
+    },
+    {
+      "sequence": 204,
+      "received_monotonic_s": 3.40202,
+      "telemetry": {
+        "speed_mps": 0.0005859353890021642,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288828,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304491758346558
+      }
+    },
+    {
+      "sequence": 205,
+      "received_monotonic_s": 3.41764,
+      "telemetry": {
+        "speed_mps": 0.0012066356268607907,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288843,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630448043346405
+      }
+    },
+    {
+      "sequence": 206,
+      "received_monotonic_s": 3.43535,
+      "telemetry": {
+        "speed_mps": 0.0011470043359117375,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288861,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304476261138916
+      }
+    },
+    {
+      "sequence": 207,
+      "received_monotonic_s": 3.45312,
+      "telemetry": {
+        "speed_mps": 0.0008203607932147052,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288876,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304548382759094
+      }
+    },
+    {
+      "sequence": 208,
+      "received_monotonic_s": 3.46874,
+      "telemetry": {
+        "speed_mps": 0.001120611559599638,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288894,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304513216018677
+      }
+    },
+    {
+      "sequence": 209,
+      "received_monotonic_s": 3.48644,
+      "telemetry": {
+        "speed_mps": 0.0015272624376747343,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288912,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304464936256409
+      }
+    },
+    {
+      "sequence": 210,
+      "received_monotonic_s": 3.50095,
+      "telemetry": {
+        "speed_mps": 0.0015366535323361554,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288930,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304438710212708
+      }
+    },
+    {
+      "sequence": 211,
+      "received_monotonic_s": 3.51968,
+      "telemetry": {
+        "speed_mps": 0.0008340580906305048,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288939,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630442202091217
+      }
+    },
+    {
+      "sequence": 212,
+      "received_monotonic_s": 3.5343,
+      "telemetry": {
+        "speed_mps": 0.001084957233009239,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288963,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630440890789032
+      }
+    },
+    {
+      "sequence": 213,
+      "received_monotonic_s": 3.552,
+      "telemetry": {
+        "speed_mps": 0.001794066047295928,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288981,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304439902305603
+      }
+    },
+    {
+      "sequence": 214,
+      "received_monotonic_s": 3.5676,
+      "telemetry": {
+        "speed_mps": 0.0012503415604846345,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 288990,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304441094398499
+      }
+    },
+    {
+      "sequence": 215,
+      "received_monotonic_s": 3.58526,
+      "telemetry": {
+        "speed_mps": 0.0009500480438065197,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289014,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304470896720886
+      }
+    },
+    {
+      "sequence": 216,
+      "received_monotonic_s": 3.60088,
+      "telemetry": {
+        "speed_mps": 0.0013502131009267436,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289029,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304503679275513
+      }
+    },
+    {
+      "sequence": 217,
+      "received_monotonic_s": 3.6186,
+      "telemetry": {
+        "speed_mps": 0.0011768034245404932,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289041,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304468512535095
+      }
+    },
+    {
+      "sequence": 218,
+      "received_monotonic_s": 3.63631,
+      "telemetry": {
+        "speed_mps": 0.0012986015321479903,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289062,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304435133934021
+      }
+    },
+    {
+      "sequence": 219,
+      "received_monotonic_s": 3.65091,
+      "telemetry": {
+        "speed_mps": 0.0013759288574672407,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289080,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304425001144409
+      }
+    },
+    {
+      "sequence": 220,
+      "received_monotonic_s": 3.66972,
+      "telemetry": {
+        "speed_mps": 0.0014926976938214567,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289089,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304438710212708
+      }
+    },
+    {
+      "sequence": 221,
+      "received_monotonic_s": 3.68433,
+      "telemetry": {
+        "speed_mps": 0.001664672874742084,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289113,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.01871395111084,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304489970207214
+      }
+    },
+    {
+      "sequence": 222,
+      "received_monotonic_s": 3.70206,
+      "telemetry": {
+        "speed_mps": 0.0026235711346897814,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289131,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304474472999573
+      }
+    },
+    {
+      "sequence": 223,
+      "received_monotonic_s": 3.71771,
+      "telemetry": {
+        "speed_mps": 0.0020045139050732055,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289140,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018714904785156,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.630449116230011
+      }
+    },
+    {
+      "sequence": 224,
+      "received_monotonic_s": 3.73546,
+      "telemetry": {
+        "speed_mps": 0.0010624672156862086,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289161,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018715858459473,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304525136947632
+      }
+    },
+    {
+      "sequence": 225,
+      "received_monotonic_s": 3.75006,
+      "telemetry": {
+        "speed_mps": 0.002278860192745924,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289173,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018716812133789,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304566264152527
+      }
+    },
+    {
+      "sequence": 226,
+      "received_monotonic_s": 3.76884,
+      "telemetry": {
+        "speed_mps": 0.001396727877565556,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289191,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018717765808105,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304497122764587
+      }
+    },
+    {
+      "sequence": 227,
+      "received_monotonic_s": 3.78344,
+      "telemetry": {
+        "speed_mps": 0.0014522843735499515,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289200,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018716812133789,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304545402526855
+      }
+    },
+    {
+      "sequence": 228,
+      "received_monotonic_s": 3.80116,
+      "telemetry": {
+        "speed_mps": 0.0011908198292884561,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289230,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018718719482422,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304509043693542
+      }
+    },
+    {
+      "sequence": 229,
+      "received_monotonic_s": 3.81685,
+      "telemetry": {
+        "speed_mps": 0.0012679801632960637,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289248,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018717765808105,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304596662521362
+      }
+    },
+    {
+      "sequence": 230,
+      "received_monotonic_s": 3.83458,
+      "telemetry": {
+        "speed_mps": 0.0009802715956336921,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289263,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018717765808105,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304599046707153
+      }
+    },
+    {
+      "sequence": 231,
+      "received_monotonic_s": 3.85231,
+      "telemetry": {
+        "speed_mps": 0.0008763433046018083,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289278,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018719673156738,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304641962051392
+      }
+    },
+    {
+      "sequence": 232,
+      "received_monotonic_s": 3.8669,
+      "telemetry": {
+        "speed_mps": 0.000495010689418349,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289293,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018719673156738,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304636597633362
+      }
+    },
+    {
+      "sequence": 233,
+      "received_monotonic_s": 3.88568,
+      "telemetry": {
+        "speed_mps": 0.0016534002497792244,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289311,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018719673156738,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304665207862854
+      }
+    },
+    {
+      "sequence": 234,
+      "received_monotonic_s": 3.90036,
+      "telemetry": {
+        "speed_mps": 0.0007625634963106777,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289326,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018720626831055,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304691433906555
+      }
+    },
+    {
+      "sequence": 235,
+      "received_monotonic_s": 3.91833,
+      "telemetry": {
+        "speed_mps": 0.0006676958097765843,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289344,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018719673156738,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304690837860107
+      }
+    },
+    {
+      "sequence": 236,
+      "received_monotonic_s": 3.93606,
+      "telemetry": {
+        "speed_mps": 0.0007730281342648797,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289359,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018718719482422,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304695010185242
+      }
+    },
+    {
+      "sequence": 237,
+      "received_monotonic_s": 3.95167,
+      "telemetry": {
+        "speed_mps": 0.0003794322644049922,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289377,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018718719482422,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304709911346436
+      }
+    },
+    {
+      "sequence": 238,
+      "received_monotonic_s": 3.96941,
+      "telemetry": {
+        "speed_mps": 0.0017857486899528238,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289392,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018718719482422,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304724216461182
+      }
+    },
+    {
+      "sequence": 239,
+      "received_monotonic_s": 3.98407,
+      "telemetry": {
+        "speed_mps": 0.0025810712638000646,
+        "throttle": 0.0,
+        "brake": 1.0,
+        "steering": 0.0,
+        "gear_raw": 1,
+        "rpm": 900,
+        "spline": 0.9773150682449341,
+        "lap": 0,
+        "lap_time_ms": 289410,
+        "tyres_out": 0,
+        "position": [
+          -253.0135040283203,
+          -12.018719673156738,
+          -298.1244201660156
+        ],
+        "heading_rad": 0.6304712295532227
+      }
+    }
+  ]
+}

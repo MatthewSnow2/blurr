@@ -103,3 +103,26 @@ test('ACC evidence reports speed and paused time, and claims no pose, reference 
     reference: 'unavailable', braking: 'unavailable', collision: 'unavailable',
   });
 });
+
+test('original AC evidence matches ACC: speed and paused time, no pose, reference or braking metric', () => {
+  const session = base();
+  session.source = 'ac';
+  session.simulator = 'Assetto Corsa';
+  session.analysisVersion = 'raw-v1';
+  session.referenceKind = 'unavailable';
+  session.seed = null;
+  session.timestepS = null;
+  session.meanAbsLateralDeviationM = null;
+  session.maxAbsLateralDeviationM = null;
+  session.pauseGaps = [{ startS: 183, durationS: 68 }];
+  const evidence = buildSessionEvidence(session);
+  assert.equal(evidence.metrics.mean_abs_lateral_deviation_m, undefined);
+  assert.equal(evidence.metrics.mean_speed_mps.value, 2.5);
+  assert.equal(evidence.metrics.mean_speed_mps.label, 'Mean reported speed');
+  assert.equal(evidence.metrics.paused_s.value, 68);
+  assert.equal(evidence.metrics.duration_s.label, 'Monotonic reception duration');
+  assert.deepEqual(evidence.capabilities, {
+    pose: 'unavailable', speed: 'measured', steering: 'unavailable',
+    reference: 'unavailable', braking: 'unavailable', collision: 'unavailable',
+  });
+});

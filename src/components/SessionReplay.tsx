@@ -42,7 +42,7 @@ const SessionReplay: React.FC<SessionReplayProps> = ({ session, datasetLabel, vi
   }, [sample, session]);
 
   const isF1 = session.source === 'f1tenth';
-  const isAcc = session.source === 'acc';
+  const isAssetto = session.source === 'acc' || session.source === 'ac';
   const pausedS = (session.pauseGaps ?? []).reduce((sum, gap) => sum + gap.durationS, 0);
   return (
     <div className="w-full max-w-6xl mx-auto space-y-8">
@@ -94,8 +94,8 @@ const SessionReplay: React.FC<SessionReplayProps> = ({ session, datasetLabel, vi
           <p className="text-xs text-chrome-400 mb-4">
             {isF1
               ? 'Metric simulator pose.'
-              : isAcc
-                ? 'Not shown for ACC yet: the world-coordinate axes have not been verified against a moving recording.'
+              : isAssetto
+                ? `Not shown for ${session.source === 'ac' ? 'Assetto Corsa' : 'ACC'} yet: the world-coordinate axes have not been verified against a moving recording.`
                 : 'Raw simulator coordinates; the baseline connector does not declare their physical unit.'}
           </p>
           {trace.points ? (
@@ -131,7 +131,7 @@ const SessionReplay: React.FC<SessionReplayProps> = ({ session, datasetLabel, vi
                 <Metric label="Raceline distance" value={formatNumber(sample.referenceSM, 'm')} />
                 <Metric label="Curvature" value={formatNumber(sample.curvaturePerM, '1/m', 6)} />
               </>
-            ) : isAcc ? (
+            ) : isAssetto ? (
               <>
                 <Metric label="Speed" value={formatNumber(sample.speedMps, 'm/s')} />
                 <Metric label="Throttle" value={formatNumber(sample.throttle ?? null, '(0 to 1)')} />

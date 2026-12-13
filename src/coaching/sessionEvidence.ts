@@ -45,7 +45,7 @@ export const buildSessionEvidence = (session: StoredSession): EvidenceStore => {
     );
   }
 
-  if (session.source === 'acc') {
+  if (session.source === 'acc' || session.source === 'ac') {
     const speeds = session.samples.flatMap((sample) => sample.speedMps === null ? [] : [sample.speedMps]);
     metrics.mean_speed_mps = metric(
       'mean_speed_mps',
@@ -67,7 +67,7 @@ export const buildSessionEvidence = (session: StoredSession): EvidenceStore => {
     occurrences: {},
     capabilities: session.source === 'f1tenth'
       ? { pose: 'measured', speed: 'measured', steering: 'measured', reference: 'derived', braking: 'unavailable', collision: 'unavailable' }
-      : session.source === 'acc'
+      : session.source === 'acc' || session.source === 'ac'
         ? { pose: 'unavailable', speed: 'measured', steering: 'unavailable', reference: 'unavailable', braking: 'unavailable', collision: 'unavailable' }
         : { pose: 'unavailable', speed: 'unavailable', steering: 'unavailable', reference: 'unavailable', braking: 'unavailable', collision: 'unavailable' },
   };
