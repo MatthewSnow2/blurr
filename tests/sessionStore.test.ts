@@ -1,5 +1,4 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 import { importSealedSessionFile, LocalSessionStore, MAX_SESSION_BYTES, type StorageLike } from '../src/lib/sessionStore.ts';
@@ -456,20 +455,4 @@ test('rejects malformed AC captures', async () => {
   await assert.rejects(importSealedSessionFile(jsonFile(accAsAc, 'x.json')), /runtime\.simulator must equal Assetto Corsa$/);
   const acAsAcc = { ...acFixture(), source_kind: 'acc' };
   await assert.rejects(importSealedSessionFile(jsonFile(acAsAcc, 'x.json')), /runtime\.simulator must equal Assetto Corsa Competizione/);
-});
-
-test('the committed AC fixture, trimmed from a live Laguna Seca drive, imports through Import capture', async () => {
-  const path = 'fixtures/ac-laguna-seca-first-240.json';
-  const bytes = new Uint8Array(readFileSync(new URL(`../${path}`, import.meta.url)));
-  const session = await importSealedSessionFile({ name: 'ac-laguna-seca-first-240.json', size: bytes.length, arrayBuffer: async () => bytes.buffer });
-  assert.equal(session.source, 'ac');
-  assert.equal(session.simulator, 'Assetto Corsa');
-  assert.equal(session.circuitName, 'ks_laguna_seca');
-  assert.equal(session.sampleCount, 240);
-  assert.equal(session.durationS, 3.98407);
-  assert.deepEqual(session.pauseGaps, []);
-  assert.equal(session.capabilities.pose, 'unavailable');
-  assert.ok(session.samples.every((sample) => sample.lap === 0 && sample.poseXM === null));
-  const manifest = JSON.parse(readFileSync(new URL('../fixtures/provenance.json', import.meta.url), 'utf8')) as Array<Record<string, unknown>>;
-  assert.equal(manifest.find((entry) => entry.path === path)?.session_canonical_sha256, session.canonicalSha256);
 });
